@@ -64,3 +64,15 @@ kubectl describe pod stramlit-app
 kubectl describe svc streamlit-app
 
 minikube service streamlit-service --url
+
+git checkout -b streamlit-image
+
+# add the picture
+
+git add . && git commit -m "add streamlit screenshot"
+
+git checkout main
+
+git merge streamlit-image
+
+git push origin main
