@@ -1,7 +1,0 @@
-# clone the repo - to another foldser:
-git clone https://github.com/yosefanaliza/streamlit_minikube_app
-
-minikube start
-
-minikube status
-
