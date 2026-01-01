@@ -8,3 +8,4 @@ spec:
     image: yosefshoval/streamlit-app:v1
     ports:
     - containerPort: 8080
+      
