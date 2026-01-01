@@ -1,0 +1,1 @@
+# This branch including commands.txt that follows over each command that I'm write in each step in the system building.

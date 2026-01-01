@@ -1,0 +1,66 @@
+# clone the repo - to another foldser:
+git clone https://github.com/yosefanaliza/streamlit_minikube_app
+
+minikube start
+
+minikube status
+
+git checkout -b docker
+
+# after moving app files into my repo:
+
+git add .
+
+git commit -m "add app files"
+
+docker build -t streamlit-app .
+
+docker run -d streamlit-app
+
+docker tag streamlit-app:v1 yosefshoval/streamlit-app:v1
+
+docker login
+
+docker push yosefshoval/streamlit-app:v1
+
+git checkout -b pod
+
+git add .
+
+git commit -m "add pod.yaml file"
+
+git checkout -b service
+
+git add .
+
+git commit -m "add service.yaml file"
+
+git add .
+
+git commit -m "add kubectl and minikube commands to the commands file"
+
+git checkout main
+
+git merge docker
+
+git merge pod
+
+git merge service
+
+git push origin main
+
+kubectl apply -f pod.yaml
+
+kubectl apply -f service.yaml
+
+kubectl get pods
+
+kubectl get svc
+
+kubectl logs streamlit-app
+
+kubectl describe pod stramlit-app
+
+kubectl describe svc streamlit-app
+
+minikube service streamlit-service --url
