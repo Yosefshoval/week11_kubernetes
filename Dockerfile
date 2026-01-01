@@ -8,4 +8,4 @@ RUN pip install -r requirements.txt
 
 COPY . .
 
-CMD ["streamlit",  "run" ".\main.py"]
+CMD ["streamlit",  "run", "./main.py"]
